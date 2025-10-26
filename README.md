@@ -1,2 +1,2 @@
 # MyGitTest
-lab5
+git_lab5
